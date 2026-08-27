@@ -11,7 +11,10 @@ côte** plutôt qu'un chiffre unique :
 Chaque nombre affiché est un calcul refaisable par n'importe qui depuis les
 fichiers publics d'origine, daté, avec sa preuve attachée.
 
-> Statut : **conception**. Rien n'est implémenté à ce jour. Le dépôt contient la
+> Statut : **conception**. Aucun code de produit n'est implémenté. Les chiffres
+> cités dans ces pages ne sont pas des estimations : ils viennent de mesures
+> réellement exécutées sur les archives publiques, hors pipeline, dont le
+> protocole et les commandes sont consignés dans le dépôt. Le dépôt contient la
 > méthode, la feuille de route et les arbitrages.
 
 ## Ce que l'outil ne fait pas
